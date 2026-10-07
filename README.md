@@ -39,6 +39,9 @@ The professional contact details displayed in the portfolio and résumé remain 
 - [resume.html](./resume.html): printable professional résumé. Use **Print / Save as PDF** and choose the browser's PDF destination.
 - [src/resume.css](./src/resume.css): résumé screen and A4 print layouts.
 - [src/main.js](./src/main.js): mobile navigation, active section links, accessible native dialogs, clipboard feedback, and copyright year.
+- [public/theme.js](./public/theme.js): shared theme initialization and preference handling, loaded before styles on both pages to avoid a light-theme flash.
+
+Both pages default to the system color theme and follow operating-system changes live. The **System / Light / Dark** selector provides a manual override, remembered in local storage and synchronized across open tabs. Choosing **System** clears the override. If storage is unavailable, theme switching still works for the current page and logs a warning. Résumé printing always uses a light layout regardless of the screen theme.
 
 Contact buttons use the visitor's email application; there is no form that pretends to submit. Clipboard failure displays an explicit manual-copy alternative. Dialogs support Escape, backdrop dismissal, keyboard focus containment, and focus return.
 
