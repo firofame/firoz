@@ -1,0 +1,55 @@
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - name: Check personal instructions are excluded
+        run: |
+          git ls-files -- ':(icase)AGENTS.md' ':(glob,icase)**/AGENTS.md' > "$RUNNER_TEMP/tracked-instructions.txt"
+          find dist -type f -iname AGENTS.md -print > "$RUNNER_TEMP/published-instructions.txt"
+          if [ -s "$RUNNER_TEMP/tracked-instructions.txt" ] || [ -s "$RUNNER_TEMP/published-instructions.txt" ]; then
+            echo "::error::Personal instruction files must remain untracked and outside the Pages artifact."
+            exit 1
+          fi
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v5
