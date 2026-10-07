@@ -6,11 +6,23 @@
     <meta name="theme-color" content="#f8f7f2" />
     <meta name="description" content="Professional résumé of Firoz Ahmed, Lead Engineer and React Native developer based in Trivandrum, India." />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <script src="/theme.js"></script>
     <link rel="stylesheet" href="./src/styles.css" />
     <title>Résumé — Firoz Ahmed</title>
   </head>
   <body class="resume-page">
-    <div class="resume-toolbar"><a class="text-link" href="./index.html">← Back to portfolio</a><button id="print-resume" class="button button-primary">Print / Save as PDF</button></div>
+    <div class="resume-toolbar">
+      <a class="text-link" href="./index.html">← Back to portfolio</a>
+      <div class="resume-actions">
+        <label class="sr-only" for="theme-preference">Color theme</label>
+        <select class="theme-select" id="theme-preference">
+          <option value="system">System</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+        <button id="print-resume" class="button button-primary">Print / Save as PDF</button>
+      </div>
+    </div>
     <main class="resume-sheet">
       <header class="resume-header"><p class="eyebrow">MOBILE ENGINEER · THOUGHTFUL BUILDER</p><h1>Firoz Ahmed</h1><p class="resume-role">Lead Engineer · React Native</p><div class="resume-contact"><span>Trivandrum, India</span><a href="mailto:firofame@gmail.com">firofame@gmail.com</a></div></header>
       <section><h2>Profile</h2><p>Lead Engineer at QBurst with approximately nine years of React Native experience. Mobile product experience spans healthcare, logistics, and enterprise software, with a background in computer science teaching. Experienced with React, JavaScript, the Redux ecosystem, API integrations, and publishing to the App Store and Google Play.</p></section>

@@ -9,6 +9,7 @@
     <meta property="og:description" content="Nine years of React Native. Real-world products. Software built with care." />
     <meta property="og:type" content="website" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script src="/theme.js"></script>
     <link rel="stylesheet" href="./src/styles.css" />
     <title>Firoz Ahmed — Mobile engineer. Thoughtful builder.</title>
   </head>
@@ -28,13 +29,21 @@
     <header class="site-header">
       <div class="container header-inner">
         <a class="brand" href="#home" aria-label="Firoz Ahmed, home"><span class="monogram">f<span>.</span></span><span>Firoz Ahmed<span class="brand-subtitle">ENGINEER &amp; BUILDER</span></span></a>
-        <button class="menu-toggle" aria-label="Open navigation" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
         <nav id="navigation" aria-label="Main navigation">
           <a href="#about">About</a>
           <a href="#work">Selected work</a>
           <a href="#experience">Experience</a>
           <a class="nav-contact" href="#contact">Let’s talk <svg class="icon"><use href="#arrow-up-right"/></svg></a>
         </nav>
+        <div class="header-actions">
+          <label class="sr-only" for="theme-preference">Color theme</label>
+          <select class="theme-select" id="theme-preference">
+            <option value="system">System</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+          </select>
+          <button class="menu-toggle" aria-label="Open navigation" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
+        </div>
       </div>
     </header>
 
