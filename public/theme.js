@@ -1,7 +1,7 @@
 (() => {
   const storageKey = "theme-preference";
   const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
-  let selector;
+  let controls = [];
 
   function parsePreference(value) {
     if (value === null) return "system";
@@ -21,7 +21,9 @@
     const theme = preference === "system" ? (systemTheme.matches ? "dark" : "light") : preference;
     document.documentElement.dataset.theme = theme;
     document.querySelector('meta[name="theme-color"]').content = theme === "dark" ? "#181d18" : "#f8f7f2";
-    if (selector) selector.value = preference;
+    controls.forEach((button) => {
+      button.setAttribute("aria-pressed", String(button.dataset.themePreference === preference));
+    });
   }
 
   applyTheme();
@@ -36,17 +38,19 @@
   });
 
   document.addEventListener("DOMContentLoaded", () => {
-    selector = document.querySelector(".theme-select");
-    selector.value = preference;
-    selector.addEventListener("change", () => {
-      preference = parsePreference(selector.value);
-      applyTheme();
-      try {
-        if (preference === "system") window.localStorage.removeItem(storageKey);
-        else window.localStorage.setItem(storageKey, preference);
-      } catch (error) {
-        console.warn("Could not save theme preference:", error);
-      }
+    controls = document.querySelectorAll("[data-theme-preference]");
+    applyTheme();
+    controls.forEach((button) => {
+      button.addEventListener("click", () => {
+        preference = parsePreference(button.dataset.themePreference);
+        applyTheme();
+        try {
+          if (preference === "system") window.localStorage.removeItem(storageKey);
+          else window.localStorage.setItem(storageKey, preference);
+        } catch (error) {
+          console.warn("Could not save theme preference:", error);
+        }
+      });
     });
   });
 })();

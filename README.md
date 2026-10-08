@@ -41,7 +41,7 @@ The professional contact details displayed in the portfolio and résumé remain 
 - [src/main.js](./src/main.js): mobile navigation, active section links, accessible native dialogs, clipboard feedback, and copyright year.
 - [public/theme.js](./public/theme.js): shared theme initialization and preference handling, loaded before styles on both pages to avoid a light-theme flash.
 
-Both pages default to the system color theme and follow operating-system changes live. The **System / Light / Dark** selector provides a manual override, remembered in local storage and synchronized across open tabs. Choosing **System** clears the override. If storage is unavailable, theme switching still works for the current page and logs a warning. Résumé printing always uses a light layout regardless of the screen theme.
+Both pages default to the system color theme and follow operating-system changes live. The monitor, sun, and moon icon buttons choose **System / Light / Dark**, with the selected preference highlighted. Each button has an accessible name, a tooltip, and a pressed state, and supports keyboard activation. Manual overrides are remembered in local storage and synchronized across open tabs. Choosing **System** clears the override. If storage is unavailable, theme switching still works for the current page and logs a warning. Résumé printing always uses a light layout regardless of the screen theme.
 
 Contact buttons use the visitor's email application; there is no form that pretends to submit. Clipboard failure displays an explicit manual-copy alternative. Dialogs support Escape, backdrop dismissal, keyboard focus containment, and focus return.
 
