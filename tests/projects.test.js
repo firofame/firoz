@@ -30,3 +30,12 @@ test("all internal section links and illustration icons resolve", async () => {
     assert.ok(ids.has(target), `Missing target: ${target}`);
   }
 });
+
+test("professional profile links are public and secure", async () => {
+  for (const page of ["../index.html", "../resume.html"]) {
+    const html = await readFile(new URL(page, import.meta.url), "utf8");
+    for (const url of ["https://www.linkedin.com/in/firoztvm/", "https://github.com/firofame"]) {
+      assert.ok(html.includes(`href="${url}"`), `${page} is missing ${url}`);
+    }
+  }
+});
