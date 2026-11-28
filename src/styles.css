@@ -286,6 +286,10 @@ h2 { font-family: var(--serif); font-size: clamp(35px, 3.8vw, 49px); letter-spac
 .email-copy button { display: grid; place-items: center; padding: 10px; background: transparent; border: 0; color: #bac6aa; border-radius: 4px; }
 .email-copy button:hover { background: #3d553d; }
 .email-copy .icon { width: 15px; height: 15px; }
+.social-links { display: flex; flex-wrap: wrap; gap: 8px 26px; margin-top: 24px; position: relative; z-index: 1; }
+.social-links a { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; color: #d1d9c7; }
+.social-links a:hover { color: white; text-decoration: underline; text-underline-offset: 4px; }
+.social-links .icon { width: 13px; height: 13px; }
 .copy-status { min-height: 16px; font-size: 10px; color: #d2dfc4; margin-top: 17px; position: relative; z-index: 1; }
 .contact-flower { position: absolute; right: -12px; top: 0; line-height: 1; font-size: 405px; color: #5f775124; transform: rotate(15deg); user-select: none; pointer-events: none; }
 .site-footer { position: relative; display: flex; align-items: center; gap: 30px; padding-top: 31px; padding-bottom: 57px; }
