@@ -1,5 +1,3 @@
-@import url("./resume.css");
-
 :root {
   color-scheme: light;
   --paper: #f8f7f2;
@@ -119,13 +117,13 @@ em { font-weight: 400; color: var(--olive); }
 .app-mark { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 9px; background: #314b36; color: white; }
 .app-mark .icon { width: 17px; height: 17px; }
 .app-avatar { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: #e8ebdf; font-size: 8px; font-weight: 600; }
-.app-greeting { font-size: 8px; color: #777d70; margin-bottom: 6px; }
-.phone h3 { font-family: var(--serif); font-size: 26px; line-height: 1.15; font-weight: 400; letter-spacing: -.7px; }
+.app-greeting { font-size: 8px; color: #686e62; margin-bottom: 6px; }
+.phone .phone-title { font-family: var(--serif); font-size: 26px; line-height: 1.15; font-weight: 400; letter-spacing: -.7px; }
 .appointment { background: #dce6d0; border-radius: 11px; padding: 13px; margin-top: 17px; }
 .tiny-label { font-size: 6px; letter-spacing: 1px; }
 .appointment-title { display: flex; align-items: center; justify-content: space-between; font-size: 12px; font-weight: 600; margin-top: 8px; }
 .appointment-title .icon { width: 13px; height: 13px; }
-.appointment p { font-size: 7px; color: #62725b; margin-top: 5px; }
+.appointment p { font-size: 7px; color: #4f5e49; margin-top: 5px; }
 .appointment-bottom { display: flex; align-items: center; justify-content: space-between; margin-top: 15px; font-size: 7px; }
 .mini-avatars { display: flex; padding-left: 2px; }
 .mini-avatars i { display: grid; place-items: center; width: 20px; height: 20px; margin-left: -3px; background: #fcfbf7; border: 2px solid #dce6d0; border-radius: 50%; font-style: normal; font-size: 9px; color: #314b36; }
@@ -180,7 +178,7 @@ h2 { font-family: var(--serif); font-size: clamp(35px, 3.8vw, 49px); letter-spac
 .tablet-logo { color: #40603d; font-size: 21px; padding: 8px 0 2px; }
 .tablet-sidebar i { width: 10px; height: 4px; background: #bccab4; border-radius: 2px; }
 .tablet-content { padding: 15px 20px; flex: 1; }
-.tablet-eyebrow { font-size: 6px; color: #7a8771; display: block; margin-bottom: 5px; }
+.tablet-eyebrow { font-size: 6px; color: #5f6b57; display: block; margin-bottom: 5px; }
 .tablet-content > strong { font-family: var(--serif); font-size: 20px; font-weight: 400; line-height: 1.15; letter-spacing: -.5px; }
 .tablet-progress { display: flex; gap: 4px; margin: 12px 0 10px; }
 .tablet-progress span { height: 3px; background: #dde4d6; width: 30px; border-radius: 2px; }
@@ -208,7 +206,7 @@ h2 { font-family: var(--serif); font-size: clamp(35px, 3.8vw, 49px); letter-spac
 .compass-needle { position: absolute; width: 34px; height: 103px; left: calc(50% - 17px); top: calc(50% - 51px); background: linear-gradient(#b47562 50%, #d5d0df 50%); clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); transform: rotate(34deg); }
 .compass-pin { position: absolute; width: 9px; height: 9px; top: calc(50% - 4.5px); left: calc(50% - 4.5px); border: 2px solid white; background: #7d747e; border-radius: 50%; }
 .code-pill { position: absolute; bottom: 19px; background: #faf9fc; color: #282c26; border: 1px solid #dcd8e4; padding: 10px 16px; border-radius: 5px; font-family: monospace; font-size: 9px; transform: rotate(3deg); }
-.code-pill > span { color: #a099ac; margin-right: 5px; }
+.code-pill > span { color: #6e6680; margin-right: 5px; }
 .logistics-art { background: var(--logistics-art); }
 .route-map { width: 100%; height: 100%; position: absolute; inset: 0; }
 .map-road { stroke: #faf8f2; stroke-width: 17; }
@@ -217,7 +215,7 @@ h2 { font-family: var(--serif); font-size: clamp(35px, 3.8vw, 49px); letter-spac
 .route-icon { background: #e3eadb; color: #577346; border-radius: 50%; width: 32px; height: 32px; display: grid; place-items: center; }
 .route-icon .icon { width: 18px; height: 18px; }
 .route-card strong { font-size: 12px; font-weight: 500; }
-.route-card div > span { font-size: 8px; display: block; margin-top: 5px; color: #7d8575; }
+.route-card div > span { font-size: 8px; display: block; margin-top: 5px; color: #646b5d; }
 .route-live { width: 6px; height: 6px; border-radius: 50%; background: #7e9366; margin-left: 14px; }
 .cankado-art { background: var(--cankado-art); }
 .care-orbit { position: relative; width: 290px; height: 230px; margin-top: 20px; }

@@ -37,9 +37,10 @@ The professional contact details displayed in the portfolio and résumé remain 
 - [src/projects.js](./src/projects.js): project dialog content. Keep project IDs aligned with the cards in the page.
 - [src/styles.css](./src/styles.css): responsive design, CSS illustrations, reduced-motion support, and dialog styling.
 - [resume.html](./resume.html): printable professional résumé. Use **Print / Save as PDF** and choose the browser's PDF destination.
-- [src/resume.css](./src/resume.css): résumé screen and A4 print layouts.
+- [src/resume.css](./src/resume.css): résumé screen and A4 print layouts. It imports `styles.css`, so each page ships a single stylesheet and the portfolio skips résumé-only rules.
 - [src/main.js](./src/main.js): mobile navigation, active section links, accessible native dialogs, clipboard feedback, and copyright year.
-- [public/theme.js](./public/theme.js): shared theme initialization and preference handling, loaded before styles on both pages to avoid a light-theme flash.
+- [public/theme.js](./public/theme.js): shared theme initialization and preference handling, loaded before styles on both pages to avoid a light-theme flash. Production builds inline it (see [vite.config.js](./vite.config.js)) to avoid a render-blocking request.
+- [public/og-image.png](./public/og-image.png), [public/sitemap.xml](./public/sitemap.xml), [public/robots.txt](./public/robots.txt): social preview image and crawler files. Canonical, Open Graph, and JSON-LD `Person` metadata in both pages use the absolute site URL `https://firofame.github.io/firoz/`; update them together if the site moves. [tests/seo.test.js](./tests/seo.test.js) keeps them consistent.
 
 Both pages default to the system color theme and follow operating-system changes live. The monitor, sun, and moon icon buttons choose **System / Light / Dark**, with the selected preference highlighted. Each button has an accessible name, a tooltip, and a pressed state, and supports keyboard activation. Manual overrides are remembered in local storage and synchronized across open tabs. Choosing **System** clears the override. If storage is unavailable, theme switching still works for the current page and logs a warning. Résumé printing always uses a light layout regardless of the screen theme.
 
