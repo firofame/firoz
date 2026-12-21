@@ -1,12 +1,8 @@
 # Handover
 
-Personal portfolio + printable résumé, Vite, no framework, deployed to GitHub Pages.
-
-## Decisions (why)
-
-- No framework, external fonts, analytics or backend: fast, private, nothing to maintain.
-- Theme dropdown replaced with icon buttons for accessibility; dark mode follows the system by default.
+What the code can't tell you: options we rejected, and why. The code already shows what we chose.
 
 ## Rejected options
 
-- None recorded yet. Add them here as they come up.
+- A framework, external fonts, stock photos, analytics or a backend: none are used, so the site stays fast and private and has nothing to maintain.
+- A theme dropdown: replaced with icon buttons for accessibility.
