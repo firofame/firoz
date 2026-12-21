@@ -4,5 +4,5 @@ What the code can't tell you: options we rejected, and why. The code already sho
 
 ## Rejected options
 
-- A framework, external fonts, stock photos, analytics or a backend: none are used, so the site stays fast and private and has nothing to maintain.
+- A framework, external fonts, analytics or a backend: none are used, so the site stays fast and private and has nothing to maintain.
 - A theme dropdown: replaced with icon buttons for accessibility.
